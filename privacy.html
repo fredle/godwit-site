@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy &amp; cookies — Godwit Data</title>
+<meta name="description" content="How Godwit Data handles personal data and cookies on godwit.uk.">
+<meta name="robots" content="noindex, follow">
+<link rel="stylesheet" href="fonts.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>
+  :root { --bg:#EEF1EC; --fg:#14231F; --muted:#51655F; --line:#D5DBD3; --card:#F6F8F4; --accent:#A64B2A; --accent-contrast:#FBF9F6; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#101B18; --fg:#E8EDE7; --muted:#9FB0A8; --line:#26362F; --card:#16241F; --accent:#D07A50; --accent-contrast:#14231F; } }
+  :root[data-theme="dark"] { --bg:#101B18; --fg:#E8EDE7; --muted:#9FB0A8; --line:#26362F; --card:#16241F; --accent:#D07A50; --accent-contrast:#14231F; }
+  :root[data-theme="light"] { --bg:#EEF1EC; --fg:#14231F; --muted:#51655F; --line:#D5DBD3; --card:#F6F8F4; --accent:#A64B2A; --accent-contrast:#FBF9F6; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:"IBM Plex Sans",system-ui,sans-serif; font-size:16.5px; line-height:1.68; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:1060px; margin:0 auto; padding:0 24px; }
+  h1,h2 { font-family:"Newsreader",Georgia,serif; line-height:1.14; text-wrap:balance; }
+  a { color:inherit; }
+  .eyebrow { font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:.15em; text-transform:uppercase; color:var(--accent); display:block; margin-bottom:14px; }
+  header { padding:24px 0; }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; gap:14px 24px; flex-wrap:wrap; }
+  .lockup { display:flex; align-items:center; gap:12px; text-decoration:none; }
+  .lockup svg { width:38px; height:38px; }
+  .word { font-family:"Newsreader",Georgia,serif; font-size:21px; font-weight:600; white-space:nowrap; }
+  .word span { font-weight:500; color:var(--muted); }
+  nav { display:flex; gap:24px; align-items:center; }
+  nav a { text-decoration:none; font-size:14.5px; font-weight:500; color:var(--muted); }
+  nav a:hover { color:var(--fg); }
+  .btn { display:inline-block; padding:11px 20px; border-radius:4px; font-weight:600; font-size:14.5px; text-decoration:none; background:var(--accent); color:var(--accent-contrast) !important; }
+  .btn:hover { filter:brightness(1.08); }
+  a:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+  @media (max-width:680px) { nav a:not(.btn) { display:none; } }
+  .article { max-width:740px; padding-top:40px; }
+  .article h1 { font-size:clamp(32px,5vw,46px); font-weight:600; margin:0 0 18px; }
+  .article .stand { font-size:19.5px; margin-bottom:34px; font-family:"Newsreader",Georgia,serif; font-style:italic; color:var(--muted); }
+  .article h2 { font-size:25px; font-weight:600; margin:38px 0 10px; }
+  .article p, .article li { max-width:66ch; }
+  .article ul { padding-left:22px; }
+  .article strong { font-weight:600; }
+  table { border-collapse:collapse; width:100%; margin:18px 0; font-size:14.5px; }
+  th, td { text-align:left; padding:9px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-family:"IBM Plex Mono",monospace; font-size:11.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); }
+  .backlink { padding:20px 0 60px; }
+  .backlink a { font-family:"IBM Plex Mono",monospace; font-size:13px; text-decoration:none; color:var(--muted); }
+  footer { padding:30px 0 44px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
+  footer .wrap { display:flex; justify-content:space-between; gap:10px 28px; flex-wrap:wrap; }
+</style>
+<link rel="canonical" href="https://godwit.uk/privacy.html">
+<script src="analytics.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="lockup" href="./">
+      <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="7" cy="52" r="2.4" fill="currentColor"/><path d="M12 50.5 Q26 47 40 38.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="0.1 6.5" fill="none"/><path d="M18 39 C26 34 33 30.8 37.5 29.9 L55 24.2 L38 31.5 C32 33.4 25 36.6 18 39 Z" fill="currentColor"/><path d="M33 31.4 C28 24 21 18.5 13 16.5 C17 23 24 29.5 29 32.6 Z" fill="currentColor"/></svg>
+      <span class="word">Godwit <span>Data</span></span>
+    </a>
+    <nav><a href="./#services">Services</a><a href="blog/">Field Notes</a><a class="btn" href="mailto:freddie@godwit.uk?subject=Migration%20Readiness%20Assessment">Book an Assessment</a></nav>
+  </div>
+</header>
+<main class="wrap article">
+  <span class="eyebrow">Legal</span>
+  <h1>Privacy &amp; cookies</h1>
+  <p class="stand">What we collect on this website, why, and how to say no.</p>
+
+  <h2>Who we are</h2>
+  <p>This website is operated by Godwit Data, a trading division of FBL Consulting Ltd,
+  registered in England &amp; Wales. For anything in this notice, or to exercise any of
+  the rights below, contact <a href="mailto:freddie@godwit.uk">freddie@godwit.uk</a>.</p>
+
+  <h2>What we collect</h2>
+  <p>This is a brochure site. There are no accounts, no forms, and no logins — the only
+  way to contact us is by email, which you send from your own mail client. We collect
+  personal data in two circumstances:</p>
+  <ul>
+    <li><strong>If you email us.</strong> We hold your email address and whatever you
+    choose to put in the message, so we can reply and, if it becomes relevant, discuss
+    a possible engagement. Lawful basis: legitimate interests (responding to an enquiry).</li>
+    <li><strong>If you accept analytics cookies.</strong> See below. Lawful basis: your
+    consent, which you can withdraw at any time.</li>
+  </ul>
+
+  <h2>Cookies</h2>
+  <p>No cookies are set when you arrive. We ask first, and if you decline, none are set
+  and no analytics tag is loaded at all.</p>
+  <p>If you accept, we use <strong>Google Analytics 4</strong> to understand which pages
+  people read and roughly where visitors come from. We use it in a restricted
+  configuration: analytics only, with Google Consent Mode signalling that advertising
+  storage, ad personalisation and ad user data are all denied. We do not run advertising
+  on this site and we do not use analytics data to target anyone.</p>
+  <table>
+    <thead><tr><th>Cookie</th><th>Set by</th><th>Purpose</th><th>Expires</th></tr></thead>
+    <tbody>
+      <tr><td>_ga</td><td>Google Analytics</td><td>Distinguishes one visitor from another</td><td>2 years</td></tr>
+      <tr><td>_ga_&lt;id&gt;</td><td>Google Analytics</td><td>Maintains session state</td><td>2 years</td></tr>
+      <tr><td>godwit-consent-v1</td><td>This site</td><td>Remembers your accept/decline choice. Browser storage, not a cookie; set regardless of your choice so we don’t ask again.</td><td>Until you clear site data</td></tr>
+    </tbody>
+  </table>
+  <p><strong>Changing your mind.</strong> To withdraw or grant consent, clear this site’s
+  data in your browser (Settings → Privacy → cookies and site data) and the choice will
+  be offered again on your next visit. You can also block cookies for this site
+  entirely, or use Google’s
+  <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">opt-out browser add-on</a>.</p>
+
+  <h2>Sharing and transfers</h2>
+  <p>We do not sell personal data or share it for marketing. If you accept analytics,
+  Google acts as our processor and may process data outside the UK; Google relies on the
+  UK Addendum to the EU Standard Contractual Clauses for those transfers. Our website is
+  hosted on GitHub Pages, which processes request logs (including IP addresses) as part
+  of serving the site.</p>
+
+  <h2>How long we keep it</h2>
+  <p>Email correspondence: for as long as needed for the enquiry or engagement, and then
+  in line with our normal business-records retention. Analytics data: retained by Google
+  for 14 months from your last visit.</p>
+
+  <h2>Your rights</h2>
+  <p>Under UK GDPR you have the right to access the personal data we hold about you, to
+  have it corrected or erased, to restrict or object to how we use it, and to data
+  portability. Where we rely on consent, you can withdraw it at any time without
+  affecting anything done beforehand. Email
+  <a href="mailto:freddie@godwit.uk">freddie@godwit.uk</a> and we will respond within one
+  month.</p>
+  <p>If you think we have handled your data badly, please tell us first — but you have
+  the right to complain to the Information Commissioner’s Office at
+  <a href="https://ico.org.uk/make-a-complaint/" target="_blank" rel="noopener">ico.org.uk</a>
+  or on 0303 123 1113.</p>
+
+  <h2>Changes</h2>
+  <p>Last updated 3 August 2026. If we change what we collect, we will update this page
+  and, where the change is material, ask for consent again.</p>
+</main>
+<div class="wrap backlink"><a href="./">← Back to godwit.uk</a></div>
+<footer><div class="wrap"><span>Godwit Data — fixed-price data migration &amp; integration for financial services.</span><span><a href="privacy.html">Privacy &amp; cookies</a> · A trading division of FBL Consulting Ltd</span>  <span style="display:inline-flex;gap:14px;align-items:center"><a href="https://www.linkedin.com/company/godwit-data" target="_blank" rel="noopener" aria-label="Godwit Data on LinkedIn" style="color:inherit;display:inline-flex"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg></a><a href="https://www.instagram.com/godwitdata/" target="_blank" rel="noopener" aria-label="Godwit Data on Instagram" style="color:inherit;display:inline-flex"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a></span></div></footer>
+</body>
+</html>
