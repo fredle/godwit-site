@@ -9,11 +9,12 @@
 (function () {
   'use strict';
 
-  var GA_ID = 'G-XXXXXXXXXX';
+  var GA_ID = 'G-EW3857NY63';
   var STORE_KEY = 'godwit-consent-v1';
 
   // Stay completely inert until a real ID is set: no tag, no banner, no storage.
-  if (GA_ID.indexOf('X') !== -1 || !/^G-[A-Z0-9]{6,}$/.test(GA_ID)) return;
+  // Compared against the exact placeholder, since a real ID may contain an X.
+  if (GA_ID === 'G-' + 'XXXXXXXXXX' || !/^G-[A-Z0-9]{6,}$/.test(GA_ID)) return;
 
   var store = {
     get: function () {
