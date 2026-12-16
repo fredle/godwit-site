@@ -146,6 +146,15 @@
 
   /* Contact */
   .contact { text-align: left; border-top: 1px solid var(--line); }
+  .enquiry { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px 18px; margin: 30px 0 22px; max-width: 760px; }
+  .enquiry .full { grid-column: 1 / -1; }
+  .enquiry label { display: flex; flex-direction: column; gap: 6px; font-family: "IBM Plex Mono", monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  .enquiry input, .enquiry textarea { font: inherit; font-family: "IBM Plex Sans", system-ui, sans-serif; font-size: 16px; letter-spacing: normal; text-transform: none; color: var(--fg); background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 11px 12px; }
+  .enquiry textarea { min-height: 92px; resize: vertical; }
+  .enquiry input:focus-visible, .enquiry textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .enquiry .actions { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: center; }
+  .enquiry button.btn { cursor: pointer; font-family: inherit; }
+  .enquiry .hint { font-size: 13.5px; color: var(--muted); margin: 0; }
   .contact .email { font-family: "IBM Plex Mono", monospace; font-size: 18px; }
 
   footer { padding: 36px 0 48px; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--muted); }
@@ -395,11 +404,43 @@
       <h2>Got a cutover date?</h2>
       <p>Tell us the source system, the target, and the deadline. We'll tell you within
       48 hours whether we can hit it, and what the Assessment will cost.</p>
+      <form class="enquiry" id="enquiry" action="mailto:info@godwit.uk" method="post" enctype="text/plain">
+        <label>Source system<input name="source" type="text" placeholder="e.g. Intelliflo, in-house SQL" required></label>
+        <label>Target system<input name="target" type="text" placeholder="e.g. new platform or core" required></label>
+        <label>Deadline<input name="deadline" type="text" placeholder="e.g. cutover Q2 2027" required></label>
+        <label>Rough volume<input name="volume" type="text" placeholder="e.g. 40,000 clients"></label>
+        <label class="full">Anything else we should know<textarea name="notes" placeholder="Acquisition, contract expiry, regulatory date…"></textarea></label>
+        <div class="actions full">
+          <button class="btn btn-primary" type="submit">Get the 48-hour answer</button>
+          <p class="hint">Opens an email in your own mail client — nothing is sent until you press send.</p>
+        </div>
+      </form>
       <p class="email"><a href="mailto:info@godwit.uk">info@godwit.uk</a></p>
-      <a class="btn btn-primary" href="mailto:info@godwit.uk?subject=Migration%20Readiness%20Assessment">Book a Migration Readiness Assessment</a>
     </div>
   </section>
 </main>
+<script>
+(function () {
+  var form = document.getElementById('enquiry');
+  if (!form) return;
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = form.elements;
+    var v = function (n) { return (f[n].value || '').trim(); };
+    var subject = 'Migration enquiry: ' + v('source') + ' to ' + v('target');
+    var body = [
+      'Source system: ' + v('source'),
+      'Target system: ' + v('target'),
+      'Deadline: ' + v('deadline'),
+      'Rough volume: ' + (v('volume') || '-'),
+      '',
+      v('notes')
+    ].join('\n');
+    if (window.gtag) window.gtag('event', 'generate_lead', { method: 'enquiry_form' });
+    window.location.href = 'mailto:info@godwit.uk?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  });
+})();
+</script>
 
 <footer>
   <div class="wrap">
