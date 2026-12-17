@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ten questions to ask a data migration partner before you sign — Field Notes — Godwit Data</title>
+<meta name="description" content="What a good answer sounds like, what should make you slow down, and our own answers to all ten.">
+<link rel="stylesheet" href="../fonts.css">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<style>
+  :root { --bg:#EEF1EC; --fg:#14231F; --muted:#51655F; --line:#D5DBD3; --card:#F6F8F4; --accent:#A64B2A; --accent-contrast:#FBF9F6; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#101B18; --fg:#E8EDE7; --muted:#9FB0A8; --line:#26362F; --card:#16241F; --accent:#D07A50; --accent-contrast:#14231F; } }
+  :root[data-theme="dark"] { --bg:#101B18; --fg:#E8EDE7; --muted:#9FB0A8; --line:#26362F; --card:#16241F; --accent:#D07A50; --accent-contrast:#14231F; }
+  :root[data-theme="light"] { --bg:#EEF1EC; --fg:#14231F; --muted:#51655F; --line:#D5DBD3; --card:#F6F8F4; --accent:#A64B2A; --accent-contrast:#FBF9F6; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:"IBM Plex Sans",system-ui,sans-serif; font-size:16.5px; line-height:1.68; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:1060px; margin:0 auto; padding:0 24px; }
+  h1,h2 { font-family:"Newsreader",Georgia,serif; line-height:1.14; text-wrap:balance; }
+  a { color:inherit; }
+  .eyebrow { font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:.15em; text-transform:uppercase; color:var(--accent); display:block; margin-bottom:14px; }
+  header { padding:24px 0; }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; gap:14px 24px; flex-wrap:wrap; }
+  .lockup { display:flex; align-items:center; gap:12px; text-decoration:none; }
+  .lockup svg { width:38px; height:38px; }
+  .word { font-family:"Newsreader",Georgia,serif; font-size:21px; font-weight:600; white-space:nowrap; }
+  .word span { font-weight:500; color:var(--muted); }
+  nav { display:flex; gap:24px; align-items:center; }
+  nav a { text-decoration:none; font-size:14.5px; font-weight:500; color:var(--muted); }
+  nav a:hover { color:var(--fg); }
+  .btn { display:inline-block; padding:11px 20px; border-radius:4px; font-weight:600; font-size:14.5px; text-decoration:none; background:var(--accent); color:var(--accent-contrast) !important; }
+  .btn:hover { filter:brightness(1.08); }
+  a:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+  @media (max-width:680px) { nav a:not(.btn) { display:none; } }
+  /* index */
+  .idx-head { padding:48px 0 40px; border-bottom:1px solid var(--line); margin-bottom:36px; }
+  .idx-head h1 { font-size:clamp(34px,5vw,52px); font-weight:600; margin:0 0 16px; max-width:22ch; }
+  .stand { color:var(--muted); font-size:18.5px; max-width:58ch; margin:0; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:14px; padding-bottom:80px; }
+  .pcard { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:24px 22px; text-decoration:none; display:flex; flex-direction:column; gap:9px; }
+  .pcard:hover { border-color:var(--accent); }
+  .pcard .meta { font-family:"IBM Plex Mono",monospace; font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); }
+  .pcard h2 { font-size:21.5px; font-weight:600; margin:0; }
+  .pcard p { color:var(--muted); font-size:14.5px; margin:0; }
+  /* article */
+  .article { max-width:740px; padding-top:40px; }
+  .article h1 { font-size:clamp(32px,5vw,46px); font-weight:600; margin:0 0 18px; }
+  .article .stand { font-size:19.5px; margin-bottom:34px; font-family:"Newsreader",Georgia,serif; font-style:italic; }
+  .article h2 { font-size:25px; font-weight:600; margin:38px 0 10px; }
+  .article p { max-width:66ch; }
+  .article strong { font-weight:600; }
+  .cta { border:1px solid var(--line); background:var(--card); border-radius:8px; padding:24px; margin:48px 0 24px; }
+  .cta p { margin:0 0 14px; }
+  .backlink { padding-bottom:60px; }
+  .backlink a { font-family:"IBM Plex Mono",monospace; font-size:13px; text-decoration:none; color:var(--muted); }
+  footer { padding:30px 0 44px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
+  footer .wrap { display:flex; justify-content:space-between; gap:10px 28px; flex-wrap:wrap; }
+</style>
+<link rel="canonical" href="https://godwit.uk/blog/questions-to-ask-data-migration-partner.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Ten questions to ask a data migration partner before you sign", "description": "What a good answer sounds like, what should make you slow down, and our own answers to all ten.", "url": "https://godwit.uk/blog/questions-to-ask-data-migration-partner.html", "datePublished": "2026-12-17", "author": {"@type": "Organization", "name": "Godwit Data"}, "publisher": {"@type": "Organization", "name": "Godwit Data", "logo": {"@type": "ImageObject", "url": "https://godwit.uk/img/og.png"}}}</script>
+<script src="../analytics.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="lockup" href="../">
+      <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="7" cy="52" r="2.4" fill="currentColor"/><path d="M12 50.5 Q26 47 40 38.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="0.1 6.5" fill="none"/><path d="M18 39 C26 34 33 30.8 37.5 29.9 L55 24.2 L38 31.5 C32 33.4 25 36.6 18 39 Z" fill="currentColor"/><path d="M33 31.4 C28 24 21 18.5 13 16.5 C17 23 24 29.5 29 32.6 Z" fill="currentColor"/></svg>
+      <span class="word">Godwit <span>Data</span></span>
+    </a>
+    <nav><a href="./">Field Notes</a><a href="../#services">Services</a><a class="btn" href="mailto:info@godwit.uk?subject=Migration%20Readiness%20Assessment">Book an Assessment</a></nav>
+  </div>
+</header>
+<main class="wrap article">
+  <span class="eyebrow">Buying · 6 min read</span>
+  <h1>Ten questions to ask a data migration partner before you sign</h1>
+  <p class="stand">What a good answer sounds like, what should make you slow down, and our own answers to all ten.</p>
+  
+<p>Most migration suppliers are chosen on a slide deck and a quote. Neither
+tells you how the project will behave on the weekend it matters. These ten
+questions do. They are the ones we would ask if we were buying, and any
+supplier should be able to answer each of them in a sentence or two, in
+writing. That includes us; our own answers are at the end.</p>
+<p>For each question: what a good answer sounds like, and the answer that
+should make you slow down.</p>
+<h2>1. Is the price fixed, and what exactly triggers change control?</h2>
+<p>A good answer is a figure per source system, with the triggers for change
+listed in the statement of work: a new source system, a different target, a
+client dependency that was missed. Slow down at "fixed, subject to data
+quality". Data quality is the one thing nobody knows before the data has been
+profiled, so that clause makes the price variable in exactly the place it is
+most likely to vary. The follow-up question is whether the supplier profiles
+your data before it quotes.</p>
+<h2>2. How many full dry runs are included?</h2>
+<p>Full means a production-scale extract, the complete load, and a complete
+reconciliation at the end. A good answer is at least two, with room for a
+third: the second run exists to prove the fixes from the first. Slow down at
+"we test as we go", or at a single rehearsal the week before cutover. A dry
+run is where surprises are cheap. A plan with one dry run is a plan to meet
+some of its surprises live.</p>
+<h2>3. Does reconciliation cover every record, or a sample?</h2>
+<p>A good answer is every record, matched source to target, with the basis of
+the match stated. Sampling was a reasonable compromise when records were
+checked by hand; it is hard to defend now that the checking can be automated.
+Illustration: on a book of 400,000 accounts, a 5% sample checks 20,000 and
+leaves 380,000 that nobody looked at. If the answer is a percentage, ask what
+the supplier would say about the rest when a customer queries a balance three
+years from now.</p>
+<h2>4. Are financial totals agreed in aggregate, or per account?</h2>
+<p>An aggregate can agree while the detail is wrong. Illustration: one
+account lands £40 over, another £40 under, and the book total matches to the
+penny. A good answer is per account, per policy or per loan first, then
+rolled up to the portfolio and the book. Slow down at "the control totals
+tie" with nothing underneath them.</p>
+<h2>5. What do I hold at the end that compliance can file?</h2>
+<p>A good answer names a document and describes its contents: reconciliation
+results, the list of exceptions and what was done about each, the versions of
+the mapping and code that produced the load, and a signature. Ask to see the
+template before you sign anything. Slow down at "a completion report" with no
+description, or at a dashboard you lose access to when the contract ends.
+What you need is something that still answers the question in five years,
+when nobody on the project is still in the building.</p>
+<h2>6. Who dispositions exceptions, and who signs them off?</h2>
+<p>Every real migration has exceptions: records that will not map, values
+that break a rule, accounts that fail to reconcile first time. A good answer
+is that the supplier investigates and proposes, and a named person on your
+side approves anything that changes what a customer's record says. Each
+exception carries its cause, the action taken and the approver. Slow down if
+the supplier decides alone, and slow down more at "there won't be any".</p>
+<h2>7. Where is my data processed, and does it train anything?</h2>
+<p>A good answer names the locations and the sub-processors, and states in
+the contract, not in an email, that your data is not used to train any model.
+Most suppliers now use AI tooling somewhere in delivery, and so do we, which
+makes the follow-up essential: which tools, on what terms, and where is the
+human review gate? You want to hear that an engineer reviews and approves
+every generated mapping and transform before it touches your data, and that
+the approval is recorded. Slow down at vagueness about the tools, or at any
+description of the work with no named reviewer in it.</p>
+<h2>8. What happens to the timeline if profiling finds something ugly?</h2>
+<p>The answer depends on when profiling happens. If it comes first, before
+the delivery price and the date are set, an ugly finding arrives as a line in
+a report with options attached: fix it at source, transform around it, or
+accept it knowingly. If profiling is phase one of a contract already signed,
+the same finding arrives as a change request, and your date is the
+negotiating chip. A good answer puts profiling ahead of the commitment. Slow
+down at any plan where the price is agreed before anyone has looked at the
+data.</p>
+<h2>9. Is every transform versioned and reproducible?</h2>
+<p>The test is simple to state: could you re-run the migration from the same
+extract and get the identical result? A good answer is yes, because the
+mapping specification is versioned, the code is under version control, and
+each load records which versions produced it. This matters long after
+cutover, on the day someone asks why a field holds the value it holds. Slow
+down at manual corrections made in the target after the load, or at one-off
+scripts nobody kept.</p>
+<h2>10. Can I keep the mapping documentation if we part ways?</h2>
+<p>A good answer is yes, without conditions. The mapping specification is
+the record of what your data means and how it got where it is; it should not
+leave with the supplier. Slow down at tooling that holds the mapping in a
+format only the supplier can read. The same test applies before delivery
+starts: if you pay for an assessment, the findings and the plan should be
+yours to take to anyone.</p>
+<h2>How to use the list</h2>
+<p>Send the ten questions in writing before the shortlist meeting and ask for
+written answers. Put the replies side by side. The differences between
+suppliers are usually plainer on one page of answers than in three hours of
+presentations, and written answers can be attached to the contract.</p>
+<p>Pay attention to how the answers arrive as well as what they say. These
+are not trick questions. A supplier that has thought about them can answer
+each in a line or two; a proposal to hold a workshop on question three is
+itself an answer.</p>
+<h2>Our answers</h2>
+<p>You should hold us to the same list, so here is what we commit to. The
+price is fixed per source system and quoted after a readiness assessment that
+profiles the data first. Dry runs are full runs, at least two, each ending in
+full reconciliation. Reconciliation covers every record, and financial totals
+are agreed per account, to the penny. You receive a signed evidence pack.
+Exceptions are dispositioned with your sign-off. Your data never trains
+anything, processing locations are documented, and every generated mapping
+and transform passes an engineer's review before use. Transforms are
+versioned and reproducible. The assessment roadmap and the mapping
+documentation are yours to keep, whoever you build with.</p>
+<p>If a supplier's answers are better than ours on any of the ten, we would
+like to know which.</p>
+
+  <div class="cta">
+    <p><strong>Got a cutover date?</strong> Tell us the source system, the target, and the
+    deadline — we'll tell you within 48 hours whether we can hit it and what the
+    Assessment will cost.</p>
+    <a class="btn" href="mailto:info@godwit.uk?subject=Migration%20Readiness%20Assessment">info@godwit.uk</a>
+  </div>
+  <p class="backlink"><a href="./">← All field notes</a></p>
+</main>
+<footer><div class="wrap"><span>Godwit Data — fixed-price data migration &amp; integration for financial services.</span><span><a href="../privacy.html">Privacy &amp; cookies</a></span>  <span style="display:inline-flex;gap:14px;align-items:center"><a href="https://www.linkedin.com/company/godwit-data" target="_blank" rel="noopener" aria-label="Godwit Data on LinkedIn" style="color:inherit;display:inline-flex"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg></a><a href="https://www.instagram.com/godwitdata/" target="_blank" rel="noopener" aria-label="Godwit Data on Instagram" style="color:inherit;display:inline-flex"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a></span></div></footer>
+</body>
+</html>
